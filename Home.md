@@ -1,0 +1,1 @@
+Scripts usage described here: http://endlesspuzzle.com/bios-configuration-lenovo-devices/ 
